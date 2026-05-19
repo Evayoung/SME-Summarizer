@@ -1,0 +1,13 @@
+python-fasthtml
+faststrap
+pandas
+numpy
+scikit-learn
+joblib
+plotly
+sqlalchemy
+alembic
+psycopg2-binary
+python-dotenv
+python-multipart
+reportlab
